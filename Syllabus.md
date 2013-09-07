@@ -1,4 +1,4 @@
-# Graduate Studio: Experimental Media, ATS 5010 001
+## Experimental Media, ATS 5010 001
 __Semester / Year:__ Fall, 2013 |
 __Meeting Times:__ Friday 9am-12pm |
 __Location:__ MacLean 416 | 
@@ -18,11 +18,11 @@ Baker completed [undergraduate](http://www.slu.edu/x26069.xml) and[Masters](htt
 
 --------------------------------------------------------------------------------
 
-#### Course Description
+### Course Description
 Experimental Media introduces graduate students to the basic strategies and techniques associated with using experimental media such as robotics, microcontrollers, networked objects, and basic interactivity.
 
-__Course Goals:__ In concert with the Grad Digital Media Seminar, this course aims to equip new graduate students with foundational tools, techniques and technologies essential to a successful graduate career in Art and Technology Studies.  In addition to school fabrication resources, students will be introduced to a variety of contemporary techniques, practices and creative methodologies.
-
+### Course Goals
+In concert with the Grad Digital Media Seminar, this course aims to equip new graduate students with foundational tools, techniques and technologies essential to a successful graduate career in Art and Technology Studies.  In addition to school fabrication resources, students will be introduced to a variety of contemporary techniques, practices and creative methodologies.
 __Key goals include:__
 
 -   Working knowledge of contemporary creative coding tools, with intermediate skills in one or more
@@ -36,22 +36,26 @@ __Key goals include:__
 -   Working knowledge of intermediate linux/unix OS features (scripting, terminal, automation, etc)
 -   Building camaraderie between first year students and their classmates.
 
-__Methodology:__ Using individual in-lab and home assignments, class presentations, lectures, discussions, assigned readings, group and individual desk critiques, students will experience multiple aspects of interactive design.  Visiting artists / faculty may enhance the experience and offer additional perspectives.
+### Methodology 
+Using individual in-lab and home assignments, class presentations, lectures, discussions, assigned readings, group and individual desk critiques, students will experience multiple aspects of interactive design.  Visiting artists / faculty may enhance the experience and offer additional perspectives.
 
-__Assignments:__ The course may include workshops and several small projects, relevant technical and theoretical reading, written online responses, technical research and outings.
+### Assignments
+The course may include workshops and several small projects, relevant technical and theoretical reading, written online responses, technical research and outings.
 
-__Recommended Text:__
+### Recommended Text
 
 -   Getting Started with Arduino, Second Edition, By Massimo Banzi (aka GSA)
 -   Programming Interactivity, Second Edition By Josha Noble (aka PI)
 
 _Note: Both books are available in DRM-free eBook form from [http://oreilly.com/](http://oreilly.com/).  Steep discounts are available: [http://www.google.com/?q=coupon+oreilly.com](http://www.google.com/?q=coupon+oreilly.com)._
 
-__Reading and other Resources:__ Posted on the blog or on the SAIC course website.
+### Reading and other Resources
+Posted on the blog or on the SAIC course website.
 
-__Materials:__ Provided by the student as needed.
+### Materials
+Provided by the student as needed.
 
-__Attendance:__
+### Attendance
 
 1.  Students are best served by attending all classes.
 2.  Missing three classes will result in a class failure.  This is strictly enforced.
@@ -59,107 +63,88 @@ __Attendance:__
 
 _Tip: If you are going to be absent, late to class, or need to depart early, please contact me BEFORE class starts.  This is so I can make sure you have what you need to succeed!_
 
-__Wait Lists:__  Students wait-listed for classes will be admitted on a space available basis determined by instructors’ discretion (in consultation with the department chair).
+### Wait Lists  
+Students wait-listed for classes will be admitted on a space available basis determined by instructors’ discretion (in consultation with the department chair).
 
-__Grading Procedure/Criteria:__ Grades are credit / no-credit for this course. Credit is based on several factors: 20% participation (discussions, critiques, etc), 35% smaller projects (in class work, several week-long projects), 45% larger projects.
+### Grading Procedure/Criteria
+Grades are credit / no-credit for this course. Credit is based on several factors: 20% participation (discussions, critiques, etc), 35% smaller projects (in class work, several week-long projects), 45% larger projects.
 
-__Assistance:__ http://www.saic.edu/webspaces/portal/advising/write\_center.html
+### Assistance
+http://www.saic.edu/webspaces/portal/advising/write\_center.html
 
-__Special Needs:__ http://www.saic.edu/life/services/disabilities/index.html
+### Special Needs
+http://www.saic.edu/life/services/disabilities/index.html
 
-__Course Schedule (subject to change based on incoming skills and
-experience)__
+### Course Schedule
 
-Week 1:
+_(subject to change based on incoming skills and experience)_
 
--   Introduction to course
+#### Week 1
+- Introduction to course
+	- How does this fit in with other courses?  
+	- History of course?
+	- What does it mean for us?
+- Introduction to each other
+- Survey of Creative Coding Platforms
+	- History
+	- Contemporary Options w/ Examples
+		- openFrameworks vs. Nodebox
+		- openFrameworks vs. libCinder
+		- MaxMSP/Jitter vs. VVVV vs. PD vs. QuartzComposer
+		- Unity3D
+	- The future?
+- Survey of Creative Hardware Hacking Platforms
+	- History
+	- Contemporary Options w/ Examples
+		- Arduino (in all of its forms, clones, etc)
+		- Teensy
+		- STM32 Discovery
+		- Econotag
+		- iPhones and similar devices
+		- The future?
 
--   How does this fit in with other courses?  
--   History of course?
--   What does it mean for us?
+#### Week 2
+- Introduction to the command line.
+- Introduction to git / github.
+- Introduction to the IDE
 
--   Introduction to each other
+#### Week 3
+- Introduction to Creative Hacking/Hacking  w/Arduino+openFrameworks
+	- Anatomy of a program
+	- Programming syntax, a comparative study
+		- Basic Output (Part 1)
+		- openFrameworks: 
+			- Drawing: shapes, drawing order typography, images
+		- Arduino: 
+			- Blinking, Analog/PWM, Digital, DC motor
+	- Basic Serial Communication
+		- What is serial communication?
+		- What is 8N1? 9600?
 
--   Survey of Creative Coding Platforms
+#### Week 4
+- ATS Kinetics Lab Orientation/Authorization
+- ATS I/O Lab Orientation/Authorization
+- CNC / Shop / Orientation [(http://www.artic.edu/webspaces/portal/irfm/shops.html]())
+- Materials Roundup
+	- e.g. [http://www.inventables.com/](http://www.inventables.com/) 
 
--   History
--   Contemporary Options w/ Examples
+#### Week 5
 
--   Processing vs. Nodebox
--   openFrameworks vs. libCinder
--   MaxMSP/Jitter vs. VVVV vs. PD vs. QuartzComposer
--   Unity3D
+- Basic Output w/ Arduino (Part 2)
+	- Looping, Timing, Repetition and Iteration in openFrameworks+Arduino
+	- delays
+	- interrupts vs. polling
+	- `for` / `while` / `do` `while`
+	- Basic Input and Behaviors
+- openFrameworks: mouse, keyboard
+- Arduino: simple analog sensors: button, light sensors
 
--   The future?
-
--   Survey of Creative Hardware Hacking Platforms
-
--   History
--   Contemporary Options w/ Examples
-
--   Arduino (in all of its forms, clones, etc)
--   Teensy
--   STM32 Discovery
--   Econotag
--   iPhones and similar devices
-
--   The future?
-
--   Jitter / OSC / Computer Vision Example
-
-Week 2:
-
--   Introduction to Creative Hacking/Hacking  w/Arduino+Processing
-
--   Anatomy of a program
--   Programming syntax, a comparative study
-
--   Basic Output (Part 1)
-
--   Processing: Drawing: shapes, drawing order (see GSP ch. 3),
-    typography, images
--   Arduino: Blinking, Analog/PWM, Digital, DC motor
-
--   Basic Serial Communication
-
--   What is serial communication?
--   What is 8N1? 9600?
-
-Week 3:
-
--   ATS Kinetics Lab Orientation/Authorization
--   ATS I/O Lab Orientation/Authorization
-
--   CNC / Shop / Orientation
-    [(http://www.artic.edu/webspaces/portal/irfm/shops.html]())
--   Materials Roundup
-
--   e.g. [http://www.inventables.com/](http://www.inventables.com/) 
-
-Week 4:
-
--   TBA
-
-Week 5:
-
--   Basic Output w/ Arduino (Part 2)
--   Looping, Timing, Repetition and Iteration in Processing+Arduino
-
--   delays
--   interrupts vs. polling
--   for / while / do while
-
--   Basic Input and Behaviors
-
--   Processing: mouse, keyboard
--   Arduino: simple analog sensors: button, light sensors
-
-Week 6:
+#### Week 6
 
 -   Advanced Output Center Orientation
     [http://crit.artic.edu/aoc/faq.php](http://crit.artic.edu/aoc/faq.php)
 
--   Variables in Processing+Arduino:
+-   Variables in openFrameworks+Arduino:
 
 -   data types
 -   variables
@@ -168,25 +153,25 @@ Week 6:
 -   repetition
 -   randomness
 
-Week 7:
+#### Week 7
 
 -   Advanced Programming Theory / Syntax
 
--   Processing/Arduino
+-   openFrameworks/Arduino
 
 -   Functions
 -   OOP (Object oriented programming), Classes, Objects
 -   Arrays
 
-Week 8:
+#### Week 8
 
 -   Advanced Programming Theory / Syntax (continued)
 
-Week 9:
+#### Week 9
 
 -   Intermediate I/O
 
--   Processing:
+-   openFrameworks:
 
 -   Audio I/O
 -   Video I/O
@@ -194,20 +179,19 @@ Week 9:
 
 -   Arduino:
 
--   Hardware Serial (RS-232) (talking to processing)
+-   Hardware Serial (RS-232) (talking to openFrameworks)
 -   Intermediate sensors (gyro, accelerometer, GPS, capacitive touch,
     etc)
 -   Audio/Video on the Arduino (Survey)
 
-Week 10:
+#### Week 10
 
 -   Intermediate I/O (continued)
 
-Week 11
+#### Week 11
 
 -   Advanced I/O (Input/Output)
-
--   Processing:
+-   openFrameworks:
 
 -   Live Network feeds (push and pull)
 -   Data persistence (saving data and preferences)
@@ -222,7 +206,7 @@ Week 11
 
 -   
 
-Week 13: 
+#### Week 13
 
 -   Advanced Topics and Integration
 
@@ -232,7 +216,7 @@ Week 13: 
 -   Topics include:
 
 -   advanced 2D output (vector/svg for laser cutter/CNC)
--   3D in processing (opengl)
+-   3D in openFrameworks (opengl)
 -   advanced 3D output (DXF, Collada) for 3D printer
 
 -   Creative 3D design with sensor data (arduino)
@@ -244,11 +228,10 @@ Week 13: 
 -   Meshlab
 -   Blender || Sketchup || Rhino
 
-Week 14:
-
+#### Week 14
 -   Advanced Topics and Integration (continued)
 
-Week 15:
+#### Week 15
 
 -   Advanced Topics and Integration (continued)
 
