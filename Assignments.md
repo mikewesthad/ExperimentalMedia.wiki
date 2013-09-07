@@ -25,6 +25,7 @@
 5.  If you are an IRC user, you can usually find other openFrameworks users [here](http://webchat.freenode.net/?channels=openframeworks&uio=MT1mYWxzZSY5PXRydWUmMTE9Mjk39).
 6.  If you are a Twitter user, consider following [@openframeworks](https://twitter.com/openframeworks) and [@ofxaddons](https://twitter.com/ofxaddons).
 7.  Using the tag [openFrameworks](https://vimeo.com/search?q=openframeworks) find at least openFrameworks works that you find particularly interesting.
+8.  __Bring your Arduino to class for week 3.__
 
 ----
 #### Due Week 2
