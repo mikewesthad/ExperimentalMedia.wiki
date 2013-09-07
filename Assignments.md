@@ -1,6 +1,3 @@
-## Assignments
-
-----
 #### Due Week 3
 1.	Command Line Tasks (hint: learn more about command options with `man` - e.g. `man ls`)
 	- Download and save this [image](http://2.bp.blogspot.com/-eCCCdBG4TAM/UXOMfNo981I/AAAAAAAAIe0/MqACCbdjNtk/s320/best+puppies+picture34.jpg) file with `curl`.
