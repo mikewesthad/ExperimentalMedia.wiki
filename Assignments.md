@@ -10,7 +10,7 @@
 	- Fork our class repository (you may have already done this in class).
 	- Clone your fork of our repository into `YOUR_OPEN_FRAMEWORKS_ROOT/ExperimentalMedia`
 	- Create a folder called `YOUR_OPEN_FRAMEWORKS_ROOT/ExperimentalMedia/people/YOUR_USERNAME` (fill in the blanks appropriately)
-	- With a text editor of your choice, create a markdown file in your folder called `about.md` and add some information about yourself.  Try out some of the markdown formatting features.  Get a quick markdown tutorial [here](https://help.github.com/articles/github-flavored-markdown).
+	- Using `nano` on the command line, create a markdown file in your folder called `about.md` and add some information about yourself.  Try out some of the markdown formatting features.  Get a quick markdown tutorial [here](https://help.github.com/articles/github-flavored-markdown).
 	- Add your new file to a change set (hint: use `git add`)
 	- Commit your changes (hint: use `git commit -m "Your commit note here ...")
 	- Push your commit(s) online to github (hint: use `git push origin`).
