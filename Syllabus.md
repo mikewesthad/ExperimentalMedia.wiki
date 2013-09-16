@@ -109,8 +109,43 @@ _(subject to change based on incoming skills and experience)_
 - Introduction to the IDE
 
 #### Week 3
-- Introduction to Creative Hacking/Hacking  w/Arduino+openFrameworks
-	- Anatomy of a program
+- Bookkeeping
+	- Why are we using `git` + `http://github.com`?  Google Docs or Canvas would be a lot easier.
+	- How do I get help when I am not sure how to do something?
+		- Google it / Search a forum.
+		- Browse in your book.
+		- Ask a human (your peers or me are a good first place to )
+			- Ask you peers
+			- Ask me
+	- Assignments
+		- Essential that you are tracking with the group.
+		- Essential that you seek help from your peers or from me
+- Introduction to Programming: _A comparative studio between Arduino + openFrameworks_
+	- Anatomy of a Program
+		- openFrameworks
+		- Arduino
+	- Anatomy of an Addon
+		- openFrameworks
+		- Arduino
+	- Compiling: Under the hood
+		- `*.h` + `*.cpp`
+		- If Arduino is C++, why don't we have `*.h` / `*.cpp` files?
+		- Preprocessor
+			- An an opportunity conditionally manipulate the text of your code BEFORE it is compiled.
+			- What are _macros_?
+			- What is a preprocessor variable?
+			- Where do preprocessor variables come from?
+			- Preprocessor variables / macros often look like `__APPLE_CC__`.
+			- Important preprocessor variables 
+				- `#include`
+				- `#pragma once` vs. `#ifndef FOO ...`
+		- Compiler
+			- The process of translating our C++ langauge instructions (code) into hardware-specific instructions (code).
+			- Usually produces object ('*.o') files, usually behind the scenes.
+		- Linker
+			- 
+
+
 	- Programming syntax, a comparative study
 		- Basic Output (Part 1)
 		- openFrameworks: 

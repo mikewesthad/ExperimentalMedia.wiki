@@ -1,3 +1,32 @@
+#### Due Week 4
+1.	Read Chapters 4, 5, 8 in Programming Interactivity
+2.  Program an Arduino to blink the message `What hath God wrought` in American Morse Code on an LED.  Use one variable to control the length of the `dits` and and one variable to control the length of the `dahs`.  Do not "[hard code](http://en.wiktionary.org/wiki/hard_code)" any numbers in your program, except when assigning variables.
+	- Place program in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/Arduino/MorseBasic`
+3.  __Bonus__ Modify the Arduino program to encode any arbitrary string in morse code using the LED.
+	- Place program in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/Arduino/MorseAdvanced`
+4.  __Bonus__ Use the camera and openFrameworks to watch the LED, decipher the message and print it on the screen.
+	- Place program in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/openFrameworks/MorseDecoder`
+5.  Render [_Sol LeWitt’s 1971 Wall Drawing for the School of the MFA Boston_](http://galleristny.com/2012/10/here-are-the-instructions-for-sol-lewitts-1971-wall-drawing-for-the-school-of-the-mfa-boston/) in openFrameworks.  Save your output as a `.pdf`.  (hint: consider `ofGetWidth()`, `ofGetHeight()`, `ofRandom()`, `ofLine()`, `ofCircle()`, `examples/pdfExample`).
+	- Place program in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/openFrameworks/SolLewitt1971`
+	- Place `pdf` in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/openFrameworks/SolLewitt1971/bin/*.pdf`
+6.	__Bonus__ Add the ability to generate a new (and different) rendering of the piece each time the spacebar is pressed.
+	- Place program in folder `ExperimentalMedia/people/YOUR_USERNAME/Week4/openFrameworks/SolLewitt1971Advanced`
+7.  Add all of your programs and output to your fork of our class repository and issue a pull request to me before class begins.
+8.  Be able to answer the following questions without googling it:
+	- What do `int`, `long`, `short` and `byte` have in common?  How are they different?
+	- What do `float` and `double` have in common?  How are they different?
+	- What does the `unsigned` mean when used with `int`, `long`, `short` and `byte`?
+	- What is the function of the `void setup()` function in both openFrameworks and Arduino?
+	- What is the function of the `void loop()` in Arduino and `void draw()` in openFrameworks?
+	- What is a preprocessor?
+	- What is a compiler?
+	- What is a linker?
+	- What is an IDE? 
+	- What programming language forms the foundation of both Arduino and openFrameworks?  Who invented the language and when?
+8.  Remember to work together!
+9.  Bring your Arduino to class.
+
+----
 #### Due Week 3
 1.	Command Line Tasks (hint: learn more about command options with `man` - e.g. `man ls`)
 	- Download and save this [image](http://2.bp.blogspot.com/-eCCCdBG4TAM/UXOMfNo981I/AAAAAAAAIe0/MqACCbdjNtk/s320/best+puppies+picture34.jpg) file with `curl`.
